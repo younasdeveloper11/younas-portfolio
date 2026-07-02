@@ -9,7 +9,7 @@ import BlogDetail from "./pages/BlogDetail";
 import ProjectDetail from "./pages/ProjectDetail";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
-import Error404 from "./pages/Error404";
+import Error404 from "./pages/error404";
 import Navbar from "./components/Navbar";
 import ScrollToTop from "./components/ScrollToTop";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";

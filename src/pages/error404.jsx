@@ -1,7 +1,7 @@
 import React from 'react'
 import errorImage from '../assets/1074-800x400.jpg'
 
-const Error404 = () => {
+const error404 = () => {
   return (
    <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-blue-50 to-gray-100">
     <div className="text-center animate-fadeIn">
@@ -14,4 +14,4 @@ const Error404 = () => {
   )
 }
 
-export default Error404
+export default error404
